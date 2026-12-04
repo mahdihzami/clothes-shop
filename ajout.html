@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="controles.js"></script>
+    <link rel="stylesheet" href="mesStyles.css" />
+  </head>
+  <body>
+    <form action="" onsubmit="return verif()">
+      <fieldset>
+        <legend>Proposition d'une offre</legend>
+        <table>
+          <tr>
+            <td>Cin :</td>
+            <td><input type="text" name="cin" id="cin" /></td>
+          </tr>
+          <tr>
+            <td>Nom :</td>
+            <td><input type="text" name="n" id="n" /></td>
+          </tr>
+          <tr>
+            <td>Prenom :</td>
+            <td><input type="text" name="p" id="p" /></td>
+          </tr>
+          <tr>
+            <td>Tel :</td>
+            <td><input type="text" name="t" id="t" /></td>
+          </tr>
+          <tr>
+            <td>categorie :</td>
+            <td>
+              <select name="a" id="a">
+                <option value="0">choisi une categorie</option>
+                <option value="1">robe de soirée</option>
+                <option value="2">robe mariée</option>
+                <option value="3">koftan</option>
+                <option value="4">jebba</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>taille:</td>
+            <td><input type="radio" value="s" name="r"> s<input type="radio" value="m" name="r">m
+            <input type="radio" value="l" name="r">l
+            <input type="radio" value="xl" name="r">xl</td>
+          </tr>
+          <tr>
+            <td>Prix de location :</td>
+            <td><input type="number" name="pr" id="pr" />(en DT)</td>
+          </tr>
+          <tr>
+            <td><input type="reset" value="Annuler" /></td>
+            <td><input type="submit" value="ajouter" /></td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+    <script src="controle.js"></script>
+  </body>
+</html>

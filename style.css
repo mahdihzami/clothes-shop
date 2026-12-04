@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(241, 196, 140);
+}
+h1{
+   text-align: center;
+   color: rgb(243, 0, 36);
+}
+a{
+  text-decoration: none  ;
+}
+a:hover{
+    color: red;
+}
+.anim{
+    height: 100px;
+    text-align: center;
+    position: relative;
+    animation-name: moveAnim;
+    animation-duration: 3s;
+    animation-delay: 500ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;}
+@keyframes moveAnim {
+    0%{
+        font-size: 20px;
+        color: red;
+    }
+    50%{
+        font-size: 40px;
+        color: rgba(255, 0, 179, 0.856);
+    }
+    100%{
+        font-size: 20px;
+        color: red;
+    }
+}
+section{
+    width: 70%;
+    min-height: 400px;
+    float: right;
+}
+nav{
+    width: 30%;
+    min-height: 400px;
+    float: left;
+    background-color: #9c3333fd;
+}
+section iframe{
+    width: 100%;
+    min-height: 400px;
+}
+footer{
+    text-align: center;
+}
